@@ -1,0 +1,401 @@
+{
+ "mw": {
+  "grass": {
+   "file": "mw/grass.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "grass2": {
+   "file": "mw/grass2.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "trees": {
+   "file": "mw/trees.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "pines": {
+   "file": "mw/pines.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "rocks": {
+   "file": "mw/rocks.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "keep": {
+   "file": "mw/keep.png",
+   "fw": 32,
+   "fh": 32
+  },
+  "market": {
+   "file": "mw/market.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "chapel": {
+   "file": "mw/chapel.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "tavern": {
+   "file": "mw/tavern.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "houses": {
+   "file": "mw/houses.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "huts": {
+   "file": "mw/huts.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "well": {
+   "file": "mw/well.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "questboard": {
+   "file": "mw/questboard.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "signs": {
+   "file": "mw/signs.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "chicken": {
+   "file": "mw/chicken.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "sheep": {
+   "file": "mw/sheep.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "farmer_red": {
+   "file": "mw/farmer_red.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "farmer_cyan": {
+   "file": "mw/farmer_cyan.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "farmer_lime": {
+   "file": "mw/farmer_lime.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "farmer_purple": {
+   "file": "mw/farmer_purple.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "hero": {
+   "file": "mw/hero.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "boss_slime": {
+   "file": "mw/boss_slime.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "boss_crab": {
+   "file": "mw/boss_crab.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "boss_goblin": {
+   "file": "mw/boss_goblin.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "boss_necro": {
+   "file": "mw/boss_necro.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "boss_minotaur": {
+   "file": "mw/boss_minotaur.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "boss_yeti": {
+   "file": "mw/boss_yeti.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "boss_demon": {
+   "file": "mw/boss_demon.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "boss_dragon": {
+   "file": "mw/boss_dragon.png",
+   "fw": 32,
+   "fh": 32
+  },
+  "deadgrass": {
+   "file": "mw/deadgrass.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "winter": {
+   "file": "mw/winter.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "shore": {
+   "file": "mw/shore.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "deadtrees": {
+   "file": "mw/deadtrees.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "wintertrees": {
+   "file": "mw/wintertrees.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "winterdead": {
+   "file": "mw/winterdead.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "coconut": {
+   "file": "mw/coconut.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "cactus": {
+   "file": "mw/cactus.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "tombstones": {
+   "file": "mw/tombstones.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "portal": {
+   "file": "mw/portal.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "mausoleum": {
+   "file": "mw/mausoleum.png",
+   "fw": 32,
+   "fh": 32
+  },
+  "spearwall": {
+   "file": "mw/spearwall.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "fireball": {
+   "file": "mw/fireball.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "cliff": {
+   "file": "mw/cliff.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "wheat": {
+   "file": "mw/wheat.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_slime": {
+   "file": "mw/m_slime.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_slimeblue": {
+   "file": "mw/m_slimeblue.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_megaslime": {
+   "file": "mw/m_megaslime.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_pgrunt": {
+   "file": "mw/m_pgrunt.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_pgunner": {
+   "file": "mw/m_pgunner.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_pcaptain": {
+   "file": "mw/m_pcaptain.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_gclub": {
+   "file": "mw/m_gclub.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_gspear": {
+   "file": "mw/m_gspear.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_garcher": {
+   "file": "mw/m_garcher.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_gfarmer": {
+   "file": "mw/m_gfarmer.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_orc": {
+   "file": "mw/m_orc.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_orcmage": {
+   "file": "mw/m_orcmage.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_orcshaman": {
+   "file": "mw/m_orcshaman.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_skeleton": {
+   "file": "mw/m_skeleton.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_wendigo": {
+   "file": "mw/m_wendigo.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_mammoth": {
+   "file": "mw/m_mammoth.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_reddemon": {
+   "file": "mw/m_reddemon.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_purpledemon": {
+   "file": "mw/m_purpledemon.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "p_arrow": {
+   "file": "mw/p_arrow.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "p_bullet": {
+   "file": "mw/p_bullet.png",
+   "fw": 16,
+   "fh": 16
+  },
+  "m_dblack": {
+   "file": "mw/m_dblack.png",
+   "fw": 32,
+   "fh": 32
+  },
+  "m_dblue": {
+   "file": "mw/m_dblue.png",
+   "fw": 32,
+   "fh": 32
+  },
+  "m_dwhite": {
+   "file": "mw/m_dwhite.png",
+   "fw": 32,
+   "fh": 32
+  },
+  "m_dyellow": {
+   "file": "mw/m_dyellow.png",
+   "fw": 32,
+   "fh": 32
+  }
+ },
+ "npc": {
+  "king": {
+   "file": "npc/king.png",
+   "fw": 32,
+   "fh": 32
+  },
+  "queen": {
+   "file": "npc/queen.png",
+   "fw": 32,
+   "fh": 32
+  },
+  "merchant": {
+   "file": "npc/merchant.png",
+   "fw": 32,
+   "fh": 32
+  },
+  "mystic": {
+   "file": "npc/mystic.png",
+   "fw": 32,
+   "fh": 32
+  },
+  "bard": {
+   "file": "npc/bard.png",
+   "fw": 32,
+   "fh": 32
+  },
+  "oldman": {
+   "file": "npc/oldman.png",
+   "fw": 32,
+   "fh": 32
+  },
+  "dandy": {
+   "file": "npc/dandy.png",
+   "fw": 32,
+   "fh": 32
+  },
+  "knight": {
+   "file": "npc/knight.png",
+   "fw": 32,
+   "fh": 32
+  },
+  "guard": {
+   "file": "npc/guard.png",
+   "fw": 32,
+   "fh": 32
+  },
+  "chef": {
+   "file": "npc/chef.png",
+   "fw": 32,
+   "fh": 32
+  },
+  "nun": {
+   "file": "npc/nun.png",
+   "fw": 32,
+   "fh": 32
+  }
+ }
+}
